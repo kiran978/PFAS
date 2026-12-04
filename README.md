@@ -11,6 +11,10 @@ The primary comparison is a hierarchical logistic score versus the count of othe
 - `outputs/` contains the scientific figures, graphical abstract, and source tables used in the study.
 - `SHA256SUMS` records file integrity for the deposit.
 
+## Focused validation
+
+The [focused round](focused_validation/README.md) compares the count rule with a history-first, system-size rule using documented UCMR 3 records. It also reports missing-follow-up tipping rates separately by reason. The original results and reproduction commands remain available below.
+
 ## Rebuild paper outputs
 
 On a system with Python 3.11 or later, `unzip`, and `sha256sum`, start from a checkout of this repository.

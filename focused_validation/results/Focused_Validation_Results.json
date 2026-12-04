@@ -1,0 +1,309 @@
+{
+  "cohorts": {
+    "geographic_holdout": {
+      "full_roster": {
+        "historical_priority": {
+          "common_rate_percent": 2.893081761006289,
+          "full_roster_slots": 489,
+          "gain_per_100_at_common_rate": 3.452817327108333,
+          "known_hit_difference": 17.0,
+          "missing_groups": {
+            "both_reasons": {
+              "count_unselected_comparator_weight": 29.0,
+              "extra_positivity_points": 58.221643895033615,
+              "gain_per_100_if_target_group_unselected_all_positive": -2.3060796645702304,
+              "tipping_status": "tipping_within_0_to_100_percent",
+              "tipping_unselected_positivity_percent": 61.1147256560399,
+              "unknown_count_selected": 56,
+              "unknown_count_unselected": 249,
+              "unknown_total": 305
+            },
+            "other_uninterpretable": {
+              "count_unselected_comparator_weight": 7.0,
+              "extra_positivity_points": null,
+              "gain_per_100_if_target_group_unselected_all_positive": 2.062738742910059,
+              "tipping_status": "gain_persists_up_to_100_percent",
+              "tipping_unselected_positivity_percent": null,
+              "unknown_count_selected": 10,
+              "unknown_count_unselected": 58,
+              "unknown_total": 68
+            },
+            "outside_window": {
+              "count_unselected_comparator_weight": 22.0,
+              "extra_positivity_points": 76.74671240708976,
+              "gain_per_100_if_target_group_unselected_all_positive": -0.9160010803719566,
+              "tipping_status": "tipping_within_0_to_100_percent",
+              "tipping_unselected_positivity_percent": 79.63979416809606,
+              "unknown_count_selected": 46,
+              "unknown_count_unselected": 191,
+              "unknown_total": 237
+            }
+          },
+          "observed_count_unselected_positivity_percent": 2.2540983606557377,
+          "sharp_lower_per_100": -2.4539877300613497,
+          "sharp_upper_per_100": 8.588957055214724
+        },
+        "original_model_bounds": {
+          "actionable_entry_points": 2690,
+          "count_only_unknown": 11,
+          "known_count_hits": 25,
+          "known_outcomes_after_decision": 2385,
+          "known_primary_hits": 24,
+          "paired_lower_hits": -12,
+          "paired_lower_per_100": -2.4539877300613497,
+          "paired_upper_hits": 19,
+          "paired_upper_per_100": 3.885480572597137,
+          "primary_only_unknown": 20,
+          "retest_slots": 489,
+          "shared_unknown": 45,
+          "unknown_or_too_early_outcomes": 305
+        },
+        "uniform_random": {
+          "common_rate_percent": 2.893081761006289,
+          "full_roster_slots": 489,
+          "gain_per_100_at_common_rate": 2.5328248359634458,
+          "known_hit_difference": 12.28709791586571,
+          "missing_groups": {
+            "both_reasons": {
+              "count_unselected_comparator_weight": 41.91350996554249,
+              "extra_positivity_points": 29.550170000182526,
+              "gain_per_100_if_target_group_unselected_all_positive": -5.79047124856249,
+              "tipping_status": "tipping_within_0_to_100_percent",
+              "tipping_unselected_positivity_percent": 32.44325176118882,
+              "unknown_count_selected": 56,
+              "unknown_count_unselected": 249,
+              "unknown_total": 305
+            },
+            "other_uninterpretable": {
+              "count_unselected_comparator_weight": 8.82425335660527,
+              "extra_positivity_points": null,
+              "gain_per_100_if_target_group_unselected_all_positive": 0.7804811770267713,
+              "tipping_status": "gain_persists_up_to_100_percent",
+              "tipping_unselected_positivity_percent": null,
+              "unknown_count_selected": 10,
+              "unknown_count_unselected": 58,
+              "unknown_total": 68
+            },
+            "outside_window": {
+              "count_unselected_comparator_weight": 33.08925660893722,
+              "extra_positivity_points": 37.430618627183044,
+              "gain_per_100_if_target_group_unselected_all_positive": -4.038127589625815,
+              "tipping_status": "tipping_within_0_to_100_percent",
+              "tipping_unselected_positivity_percent": 40.32370038818933,
+              "unknown_count_selected": 46,
+              "unknown_count_unselected": 191,
+              "unknown_total": 237
+            }
+          },
+          "observed_count_unselected_positivity_percent": 2.2540983606557377,
+          "sharp_lower_per_100": -6.058570971304045,
+          "sharp_upper_per_100": 11.779624159410005
+        }
+      },
+      "historical_cover": {
+        "exact_history_match": {
+          "evaluable": 788,
+          "full_roster": 905
+        },
+        "positive_after_version_screen": {
+          "evaluable": 3,
+          "full_roster": 4
+        },
+        "prior_positive": {
+          "evaluable": 7,
+          "full_roster": 8
+        },
+        "usable_source_matched_history": {
+          "evaluable": 773,
+          "full_roster": 888
+        }
+      },
+      "observed_comparison": {
+        "actionable_entries": 2690,
+        "count_hits": 26,
+        "count_minus_history_extra_per_100": 3.669724770642202,
+        "evaluable_entries": 2385,
+        "evaluable_positives": 69,
+        "expected_random_hits": 12.521202497874457,
+        "history_added_slots_over_size_fallback": 4,
+        "history_prioritization_changed_hit_count_vs_size_fallback": 0,
+        "history_priority_hits": 10,
+        "history_selected_flagged_entries": 7,
+        "paired_95_interval": {
+          "draws_with_nonzero_budget": 2000,
+          "lower_95": 1.461339774164546,
+          "method": "paired percentile, utilities resampled within EPA region",
+          "requested_draws": 2000,
+          "seed": 20261204,
+          "upper_95": 5.09721121458292
+        },
+        "shared_slots": 198,
+        "slots_per_policy": 436,
+        "vintage_screen_changed_slots": 3,
+        "vintage_screen_history_hits": 10
+      }
+    },
+    "temporal_holdout": {
+      "full_roster": {
+        "historical_priority": {
+          "common_rate_percent": 1.4921661278288982,
+          "full_roster_slots": 832,
+          "gain_per_100_at_common_rate": 1.4423076923076923,
+          "known_hit_difference": 12.0,
+          "missing_groups": {
+            "both_reasons": {
+              "count_unselected_comparator_weight": 38.0,
+              "extra_positivity_points": 31.57894736842105,
+              "gain_per_100_if_target_group_unselected_all_positive": -3.056848181661661,
+              "tipping_status": "tipping_within_0_to_100_percent",
+              "tipping_unselected_positivity_percent": 33.07111349624995,
+              "unknown_count_selected": 70,
+              "unknown_count_unselected": 334,
+              "unknown_total": 404
+            },
+            "other_uninterpretable": {
+              "count_unselected_comparator_weight": 13.0,
+              "extra_positivity_points": 92.3076923076923,
+              "gain_per_100_if_target_group_unselected_all_positive": -0.09687721194498115,
+              "tipping_status": "tipping_within_0_to_100_percent",
+              "tipping_unselected_positivity_percent": 93.7998584355212,
+              "unknown_count_selected": 19,
+              "unknown_count_unselected": 81,
+              "unknown_total": 100
+            },
+            "outside_window": {
+              "count_unselected_comparator_weight": 25.0,
+              "extra_positivity_points": 48.0,
+              "gain_per_100_if_target_group_unselected_all_positive": -1.5176632774089873,
+              "tipping_status": "tipping_within_0_to_100_percent",
+              "tipping_unselected_positivity_percent": 49.492166127828895,
+              "unknown_count_selected": 51,
+              "unknown_count_unselected": 253,
+              "unknown_total": 304
+            }
+          },
+          "observed_count_unselected_positivity_percent": 1.104633323105247,
+          "sharp_lower_per_100": -3.125,
+          "sharp_upper_per_100": 6.009615384615385
+        },
+        "original_model_bounds": {
+          "actionable_entry_points": 4425,
+          "count_only_unknown": 19,
+          "known_count_hits": 24,
+          "known_outcomes_after_decision": 4021,
+          "known_primary_hits": 21,
+          "paired_lower_hits": -22,
+          "paired_lower_per_100": -2.644230769230769,
+          "paired_upper_hits": 25,
+          "paired_upper_per_100": 3.0048076923076925,
+          "primary_only_unknown": 28,
+          "retest_slots": 832,
+          "shared_unknown": 51,
+          "unknown_or_too_early_outcomes": 404
+        },
+        "uniform_random": {
+          "common_rate_percent": 1.4921661278288982,
+          "full_roster_slots": 832,
+          "gain_per_100_at_common_rate": 1.554434706918617,
+          "known_hit_difference": 12.93930642120786,
+          "missing_groups": {
+            "both_reasons": {
+              "count_unselected_comparator_weight": 57.26420123543417,
+              "extra_positivity_points": 22.584610424217747,
+              "gain_per_100_if_target_group_unselected_all_positive": -5.225580223517349,
+              "tipping_status": "tipping_within_0_to_100_percent",
+              "tipping_unselected_positivity_percent": 24.076776552046645,
+              "unknown_count_selected": 70,
+              "unknown_count_unselected": 334,
+              "unknown_total": 404
+            },
+            "other_uninterpretable": {
+              "count_unselected_comparator_weight": 12.74153576188599,
+              "extra_positivity_points": null,
+              "gain_per_100_if_target_group_unselected_all_positive": 0.04585166832703989,
+              "tipping_status": "gain_persists_up_to_100_percent",
+              "tipping_unselected_positivity_percent": null,
+              "unknown_count_selected": 19,
+              "unknown_count_unselected": 81,
+              "unknown_total": 100
+            },
+            "outside_window": {
+              "count_unselected_comparator_weight": 44.52266547354818,
+              "extra_positivity_points": 29.047894199520893,
+              "gain_per_100_if_target_group_unselected_all_positive": -3.7169971849257726,
+              "tipping_status": "tipping_within_0_to_100_percent",
+              "tipping_unselected_positivity_percent": 30.540060327349792,
+              "unknown_count_selected": 51,
+              "unknown_count_unselected": 253,
+              "unknown_total": 304
+            }
+          },
+          "observed_count_unselected_positivity_percent": 1.104633323105247,
+          "sharp_lower_per_100": -5.327511395940662,
+          "sharp_upper_per_100": 8.386292503938535
+        }
+      },
+      "historical_cover": {
+        "exact_history_match": {
+          "evaluable": 627,
+          "full_roster": 674
+        },
+        "positive_after_version_screen": {
+          "evaluable": 2,
+          "full_roster": 2
+        },
+        "prior_positive": {
+          "evaluable": 2,
+          "full_roster": 2
+        },
+        "usable_source_matched_history": {
+          "evaluable": 626,
+          "full_roster": 672
+        }
+      },
+      "observed_comparison": {
+        "actionable_entries": 4425,
+        "count_hits": 24,
+        "count_minus_history_extra_per_100": 1.4492753623188406,
+        "evaluable_entries": 4021,
+        "evaluable_positives": 60,
+        "expected_random_hits": 10.965265653534322,
+        "history_added_slots_over_size_fallback": 1,
+        "history_prioritization_changed_hit_count_vs_size_fallback": 0,
+        "history_priority_hits": 13,
+        "history_selected_flagged_entries": 2,
+        "paired_95_interval": {
+          "draws_with_nonzero_budget": 2000,
+          "lower_95": 0.0,
+          "method": "paired percentile, utilities resampled within EPA region",
+          "requested_draws": 2000,
+          "seed": 20261204,
+          "upper_95": 2.3384350243174734
+        },
+        "shared_slots": 302,
+        "slots_per_policy": 759,
+        "vintage_screen_changed_slots": 0,
+        "vintage_screen_history_hits": 13
+      }
+    }
+  },
+  "history_source": "https://www.epa.gov/system/files/other-files/2024-04/ucmr3-occurrence-data-by-method-classification.zip",
+  "inputs_sha256": {
+    "history": "477e62795cb8d1ef1950dcea73f6bc067edb5dc47dbeb2db5443e46e4ffdf14b",
+    "manifest": "fbcc20b61f559f0ac008c15d73bb3659f1d166d65022b8d82887bad591f46bac",
+    "original": "77579b7c262f7a736bd797d28c0e3bd6065c874eba6de0340980a5fbeb0a5b00",
+    "original_bounds": "31b35601ed1e4f0a4c446c3394581942a22c5f9cb37ff4d928d787bd3396e3b9",
+    "protocol": "e405ea7f22215c8eb6ba082ef4460e7afca63f2c774c8061c9e3ba1baabcc257",
+    "replay": "b70127c70d7337e70bbb78ecefd92aa414f20dd995afc33512e5a95bc731707d",
+    "secondary": "5a934a415162f1d904c9cbef4599b7a08a2eb596ee5940d2fc61d10c6a0993c8"
+  },
+  "nominal_budget_percent": 20,
+  "ucmr3_archive_audit": {
+    "assay_groups": 73944,
+    "earliest_collection": "2013-01-02",
+    "entry_point_target_rows": 73944,
+    "exact_entry_points": 15202,
+    "historical_positive_assay_groups": 671,
+    "latest_collection": "2016-12-13"
+  }
+}
