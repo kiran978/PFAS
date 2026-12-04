@@ -32,12 +32,12 @@ def save(fig, path):
     plt.close(fig)
 
 
-def panel(ax, x, y, w, h, title, label, color, heading=10):
+def panel(ax, x, y, w, h, title, label, color, heading=10, body=8.3):
     patch = FancyBboxPatch((x,y),w,h,boxstyle='round,pad=0.010,rounding_size=0.025',
                            edgecolor=color,facecolor='white', linewidth=1.2)
     ax.add_patch(patch)
     ax.text(x+w/2,y+h*.66,title,ha='center',va='center',color=color,fontsize=heading,weight='bold')
-    ax.text(x+w/2,y+h*.29,label,ha='center',va='center',color=INK,fontsize=8.3,linespacing=1.3)
+    ax.text(x+w/2,y+h*.29,label,ha='center',va='center',color=INK,fontsize=body,linespacing=1.3)
 
 
 def flow(out, source, primary):
@@ -100,15 +100,15 @@ def graphical_abstract(out, summary):
     fig.subplots_adjust(left=.025,right=.975,bottom=.025,top=.975)
     ax.set(xlim=(0,1),ylim=(0,1)); ax.axis('off')
     ax.text(.5,.9,'Prioritizing PFOA and PFOS retests in U.S. drinking water',ha='center',weight='bold',fontsize=19,color=INK)
-    panel(ax,.028,.43,.269,.33,'First monitoring visit','Both targets below 4 ng/L\nCount other PFAS detected',BLUE,heading=15)
-    panel(ax,.365,.43,.269,.33,'Equal retest capacity','Rank within region, water type, and month\nNominal 20% allocation',TEAL,heading=15)
+    panel(ax,.028,.43,.269,.33,'First monitoring visit','Both targets below 4 ng/L\nCount other PFAS detected',BLUE,heading=15,body=12)
+    panel(ax,.365,.43,.269,.33,'Equal retest capacity','Pool by region, source, and month\nNominal 20% allocation',TEAL,heading=15,body=12)
     temporal, geographic = (summary[key] for key in COHORTS)
     description = (f"{temporal['count_hits']} versus {temporal['random_expected_hits']:.2f} expected in 2025\n"
                    f"{geographic['count_hits']} versus {geographic['random_expected_hits']:.2f} in withheld regions")
-    panel(ax,.703,.43,.269,.33,'Observed follow-up',description,GOLD,heading=15)
+    panel(ax,.703,.43,.269,.33,'Observed follow-up',description,GOLD,heading=15,body=12)
     for start,stop in [(.31,.351),(.647,.690)]:
         ax.annotate('',xy=(stop,.598),xytext=(start,.598),arrowprops={'arrowstyle':'->','lw':1.7,'color':GRAY})
-    ax.text(.5,.26,'Estimated detections from the count rule vs. the expected yield of uniform random retests',ha='center',fontsize=12,color=INK)
+    ax.text(.5,.26,'Detections under the count rule compared with expected detections under uniform random retesting',ha='center',fontsize=12,color=INK)
     ax.text(.5,.14,'Missing follow-up leaves the gain across all eligible points uncertain.',ha='center',fontsize=10.5,color=GRAY)
     fig.savefig(out/'Graphical_Abstract.png',dpi=155,facecolor='white')
     fig.savefig(out/'Graphical_Abstract.pdf',facecolor='white')
