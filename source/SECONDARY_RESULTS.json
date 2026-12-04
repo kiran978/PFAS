@@ -1,0 +1,68 @@
+{
+  "cohorts": {
+    "geographic_holdout": {
+      "count_hits": 26,
+      "count_to_random_yield_ratio": 2.0764778785754516,
+      "count_yield_per_100": 5.963302752293578,
+      "evaluable_entries": 2385,
+      "full_roster": {
+        "actionable_entries": 2690,
+        "known_count_hits": 25,
+        "known_count_minus_expected_random_hits": 12.28709791586571,
+        "lower_per_100": -6.058570971304045,
+        "min_unselected_unknown_positives_to_erase_gain_if_no_selected_unknown_positives": 62,
+        "slots": 489,
+        "unknown_other": 249,
+        "unknown_selected": 56,
+        "upper_per_100": 11.779624159410005
+      },
+      "gain_per_100": 3.091467317001271,
+      "interval": {
+        "draws_with_slots": 2000,
+        "lower_95": 1.0805513714278097,
+        "requested_draws": 2000,
+        "seed": 20261204,
+        "upper_95": 4.564555399602291
+      },
+      "observed_positives": 69,
+      "random_expected_hits": 12.521202497874457,
+      "random_yield_per_100": 2.871835435292307,
+      "slots": 436
+    },
+    "temporal_holdout": {
+      "count_hits": 24,
+      "count_to_random_yield_ratio": 2.188729462497274,
+      "count_yield_per_100": 3.1620553359683794,
+      "evaluable_entries": 4021,
+      "full_roster": {
+        "actionable_entries": 4425,
+        "known_count_hits": 24,
+        "known_count_minus_expected_random_hits": 12.93930642120786,
+        "lower_per_100": -5.327511395940662,
+        "min_unselected_unknown_positives_to_erase_gain_if_no_selected_unknown_positives": 65,
+        "slots": 832,
+        "unknown_other": 334,
+        "unknown_selected": 70,
+        "upper_per_100": 8.386292503938535
+      },
+      "gain_per_100": 1.7173563038821709,
+      "interval": {
+        "draws_with_slots": 2000,
+        "lower_95": 0.6094663208652638,
+        "requested_draws": 2000,
+        "seed": 20261204,
+        "upper_95": 2.628682848348354
+      },
+      "observed_positives": 60,
+      "random_expected_hits": 10.965265653534322,
+      "random_yield_per_100": 1.4446990320862085,
+      "slots": 759
+    }
+  },
+  "nominal_budget_percent": 20,
+  "sha256_inputs": {
+    "manifest": "fbcc20b61f559f0ac008c15d73bb3659f1d166d65022b8d82887bad591f46bac",
+    "prior_results": "77579b7c262f7a736bd797d28c0e3bd6065c874eba6de0340980a5fbeb0a5b00",
+    "replay": "b70127c70d7337e70bbb78ecefd92aa414f20dd995afc33512e5a95bc731707d"
+  }
+}
